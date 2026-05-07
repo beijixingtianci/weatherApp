@@ -1,0 +1,26 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: weather-backend-svc
+spec:
+  selector:
+    app: weather-backend
+  ports:
+    - port: 8000
+      targetPort: 8000
+  type: ClusterIP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: weather-frontend-svc
+spec:
+  selector:
+    app: weather-frontend
+  ports:
+    - port: 80
+      targetPort: 80
+      # Minikube에서는 NodePort 또는 LoadBalancer
+      # 아래는 예시로 NodePort 사용
+      nodePort: 30080
+  type: NodePort
