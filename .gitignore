@@ -1,16 +1,9 @@
 # Python
 __pycache__/
-*.py[cod]
-*.so
-.Python
-env/
-venv/
-*.egg-info/
+*.pyc
+*.pyo
 
-# Docker
-*.log
-
-# 환경 변수 (절대 커밋 금지!)
+# Environment variables (contains API keys!)
 .env
 
 # IDE
@@ -18,5 +11,5 @@ venv/
 .idea/
 
 # OS
-.DS_Store
 Thumbs.db
+.DS_Store
